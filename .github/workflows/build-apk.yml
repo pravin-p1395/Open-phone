@@ -46,7 +46,7 @@ jobs:
           echo "RELEASE_STORE_FILE=$RUNNER_TEMP/release.jks" >> "$GITHUB_ENV"
 
       - name: Build release APK
-        run: ./gradlew assembleRelease --console=plain
+        run: bash ./gradlew assembleRelease --console=plain
 
       - name: Remove the signing key
         if: always()
